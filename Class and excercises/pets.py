@@ -5,3 +5,5 @@ def describe_pet(animal_type, pet_name):
 
 
 describe_pet('hamster', 'harry') # positional arguments, order matters
+describe_pet('dog', 'willie')
+describe_pet(pet_name='harry', animal_type='hamster') # keyword arguments, order does not matter
