@@ -8,4 +8,11 @@
 # If they enter zero, a negative number, or text, print an error and re-prompt for that value.
 
 
-def 
+print("\nWelcome to The Geometry Calculator")
+print("-----------------------------------")
+print("1. Calculate the Area of a Circle")
+print("2. Calculate the Circumference of a Circle")
+print("3. Calculate the Area of a Rectangle")
+print("4. Calculate the Perimeter of a Rectangle")
+print("5. Exit")
+
