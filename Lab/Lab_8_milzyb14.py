@@ -13,7 +13,7 @@ import Rectangle as r
 
 
 while True:
-    print("\nWelcome to The Geometry Calculator")
+    print("\nWelcome to The Geometry Calculator!")
     print("-----------------------------------")
     print("1. Calculate the Area of a Circle")
     print("2. Calculate the Circumference of a Circle")
@@ -66,6 +66,15 @@ while True:
     elif choice == '5':
         print("\nThank you, see you another time!")
         break 
+
+# My easter egg, because why not?
+    elif choice == '6':
+        print("\nWould you like a rant?")
+        rant_choice = input("Type 'yes' or no': ").lower()
+        if rant_choice == 'yes':
+            print("\nDon't patronize me.")
+        else:
+            print("\nGood choice.")
 
     else :
         print("\nInvalid choice. Please select a number between 1 and 5.\n")
