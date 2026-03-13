@@ -24,44 +24,44 @@ while True:
     choice = input("\nPick an option (1-5): ")
 
     if choice == '1':
-        radius = float(input("Enter the radius of the circle: "))
+        radius = float(input("\nEnter the radius of the circle: "))
         if radius <= 0:
-            print("Error: Radius must be a positive number.")
+            print("\nError: Radius must be a positive number.")
             continue
         result = c.area(radius)
-        print(f"The area of the circle is: {result:.2f}")
+        print(f"\nThe area of the circle is: {result:.2f}")
 
     elif choice == '2':
-        radius = float(input("Enter the radius of the circle: "))
+        radius = float(input("\nEnter the radius of the circle: "))
         if radius <= 0:
-            print("Error: Radius must be a positive number.")
+            print("\nError: Radius must be a positive number.")
             continue 
         result = c.circumference(radius)
-        print(f"The circumference of the circle is: {result:.2f}")
+        print(f"\nThe circumference of the circle is: {result:.2f}")
     
     elif choice == '3': 
-        width = float (input("Enter the width of the rectangle: "))
+        width = float (input("\nEnter the width of the rectangle: "))
         if width <= 0:
-            print("Error: Width must be a positive number.")
+            print("\nError: Width must be a positive number.")
             continue 
-        height = float (input("Enter the height of the rectangle: "))
+        height = float (input("\nEnter the height of the rectangle: "))
         if height <= 0:
-            print("Error: Height must be a positive number.")
+            print("\nError: Height must be a positive number.")
             continue
         result = r.area(width, height)
-        print(f"The area of the rectangle is: {result:.2f}")    
+        print(f"\nThe area of the rectangle is: {result:.2f}")    
 
     elif choice == '4':
-        width = float(input("Enter the width of the rectangle: "))
+        width = float(input("\nEnter the width of the rectangle: "))
         if width <= 0:
-            print("Error: Width must be a positive number.")
+            print("\nError: Width must be a positive number.")
             continue
-        height = float(input("Enter the height of the rectangle: "))
+        height = float(input("\nEnter the height of the rectangle: "))
         if height <= 0:
-            print("Error: Height must be a positive number.")
+            print("\nError: Height must be a positive number.")
             continue
         result = r.perimeter(width, height)
-        print(f"The perimeter of the rectangle is: {result:.2f}")
+        print(f"\nThe perimeter of the rectangle is: {result:.2f}")
 
     elif choice == '5':
         print("\nThank you, see you another time!")
